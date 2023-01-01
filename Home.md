@@ -60,7 +60,7 @@ To set up the example App, you need to:
 2) Create UI helpers in HA to store the desired values you want to set the server to. Note: this is different to those in point 1 and will not do anything until you press the "Update the Server" button.
 > Option: Here is where you may want to subsitute a different sensor that contains the values you want to set the server to. For example, if you're relying on another plugin to get your off-peak schedule.
 
-3) Create your username / password as secrets
+3) Create your username / password as secrets in secrets.yaml (if you dont have this already, make it happen [https://www.home-assistant.io/docs/configuration/secrets/](https://www.home-assistant.io/docs/configuration/secrets/)
 4) Add the AppDaemon app, checking that it registers
 5) Test, test, test... and test again
 6) Double check your Growatt account for values that have been applied as you intended.
@@ -85,10 +85,10 @@ Todo
 ![image](https://user-images.githubusercontent.com/4598068/210166910-c4bf0c41-c2a5-407f-8452-198af453d485.png)
 ![image](https://user-images.githubusercontent.com/4598068/210166959-9fdfe943-e182-42e1-8132-b29979763243.png)
 
-## 3) Create Secrets.yaml Entries
+## 3) Create secrets.yaml Entries
 Todo
 
-![image](https://user-images.githubusercontent.com/4598068/210166981-e85add71-fabd-4460-8ca2-4358b27ee7da.png)
+![image](https://user-images.githubusercontent.com/4598068/210167076-a41a051c-41c4-4a6f-8824-baa79f1e3d49.png)
 
 ## 4) Create AppDaemon files
 Todo
