@@ -23,3 +23,73 @@ to allow settings to be read from the mix inverters
   * Added a read batter settings function
   * Adjusted the user agent to create a random ID
 * In the future, this functionality may be built into the HA Growatt integration. The dev is aware, but it will require some significant work.
+
+# Basic Operation
+
+The AppDaemon app works by emulating the functionality provided by an iOS / Android app in conjunction with the Shine Server capability. The Shine Server will do the communication with your plant and ensure that all the modes are switched when requested. **If the server is down, your functions will fail.**
+
+[Insert Architecture Image Here]
+
+The AppDaemon app has 2 basic functions:
+1) Get Current Values on the server (for displaying in HA)
+2) Set New Values on the server (for the new control)
+
+> :bulb: **Tip:**  It would be useful to make a plan for how you want these modes to work. Do some testing without this app to work out what you need.
+
+With this in mind we need to understand the basic modes provided by the Shine Server so that we can make the switches as we need.
+
+## Mix Inverter Settings
+By default the mix inverter will run in "Load First" mode, meaning that the plant will output to your local demands,  dynamically changing between solar and battery as required. 
+
+> :bulb: **Tip:** The server does not have a direct mode switching function. Instead, it uses "Time Slots" to schedule mode switching between given time periods. With some planning ahead, you can make this act like a mode switch.
+
+### Grid First (Grid Export Priority):
+In this mode, your plant will output to the grid at the power rate specified. Once your battery hits “Discharge Stopped SoC” it will no longer output from the batteries. This might be useful if you get paid a premium during certain periods.
+
+### Battery First (Battery Charging Priority):
+Your plant will charge batteries at the “Charge Power Rate” specified. If you select the “Ac Charge” option, it will charge the batteries from the grid during this period. This might be useful for cheaper off-peak charging periods.
+
+### Load First (Default Mode):
+If no other schedules are active, this is the mode the plant will be in. The plant will consume power from Batteries until they reach the “Discharge Stopped SoC” – at this point it will draw from the grid.
+
+# Setup Overview
+> :warning: **Important**: Make sure **AppDaemon** is working properly within your HA environment. It may also help to have  **Visual Studio Code** add-on installed too, so you can easily create and edit the files.
+
+To set up the example App, you need to:
+1) Create Sensors in HA to store the current values from the Growatt Server once you've retrieved them
+2) Create UI helpers in HA to store the desired values you want to set the server to. Note: this is different to those in point 1 and will not do anything until you press the "Update the Server" button.
+> Option: Here is where you may want to subsitute a different sensor that contains the values you want to set the server to. For example, if you're relying on another plugin to get your off-peak schedule.
+
+3) Create your username / password as secrets
+4) Add the AppDaemon app, checking that it registers
+5) Test, test, test... and test again
+6) Double check your Growatt account for values that have been applied as you intended.
+
+## 1) Create HA Sensors
+
+This step is optional.
+
+Whilst the Growatt integration does this for you, you may find it useful to use the AppDaemon app to pull the latest values from the server too. I found it useful as a way to check that the app was working properly and the server is responding as expected.
+
+If you dont do this step via a sensors file, AppDaemon can do this for you - however, the sensors will not persist between HA reboots. Any dashboards you create will show errors until you re-run the getValues function again from the app.
+
+### a) Via sensors.yaml file
+Todo
+
+### b) Via AppDaemon
+Todo
+
+## 2) Create HA Helpers
+Todo
+
+## 3) Create Secrets.yaml Entries
+Todo
+
+## 4) Create AppDaemon files
+Todo
+
+## 5) Setup a GUI and Test
+Todo
+
+## 6) Check your Growatt account
+Todo
