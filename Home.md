@@ -88,8 +88,55 @@ Todo
 ## 4) Create AppDaemon files
 Todo
 
+![image](https://user-images.githubusercontent.com/4598068/210166778-f081c8a1-b427-4a86-9bdf-e026fe3448df.png)
+
+
 ## 5) Setup a GUI and Test
 Todo
+
+![image](https://user-images.githubusercontent.com/4598068/210166766-cb510d1c-4163-46bc-8d65-ff7eb4264983.png)
+
+### Card 1 
+```type: entities
+entities:
+  - entity: input_button.house_battery_get_charge_settings_button
+    name: Get Latest Server Settings
+  - type: divider
+  - entity: sensor.battery_first_ac_charge_enabled
+    name: Battery First - Ac Charge
+  - entity: sensor.battery_first_charge_stopped_soc
+    name: Battery First - Charge Stopped SoC
+  - entity: sensor.battery_first_time_slot_1_start
+    name: Battery First - Time Slot 1 (Start)
+  - entity: sensor.battery_first_time_slot_1_stop
+    name: Battery First - Time Slot 1 (End)
+  - entity: sensor.battery_first_ac_charge_enabled
+    name: Battery First - Time Slot 1 Enabled
+  - type: divider
+  - entity: input_button.reset_time
+    name: Clear Local Sensor Values
+title: Get Values from Server
+state_color: false
+```
+
+### Card 2
+```type: entities
+entities:
+  - entity: input_select.growatt_charge_final_soc
+    name: SoC Charge Max
+  - entity: input_boolean.growatt_force_charge_on
+    name: Ac Charge
+  - entity: input_datetime.growatt_start_time
+    name: Time Slot 1 (Start)
+  - entity: input_datetime.growatt_end_time
+    name: Time Slot 1 (End)
+  - type: divider
+  - entity: input_button.house_battery_set_charge_settings_button
+    name: Update the Server
+  - entity: script.growatt_reset_time_off_peak
+    name: Reset Time to Test Values
+title: Update Server with Values```
+
 
 ## 6) Check your Growatt account
 Todo
