@@ -95,6 +95,10 @@ Todo
 
 ![image](https://user-images.githubusercontent.com/4598068/210166778-f081c8a1-b427-4a86-9bdf-e026fe3448df.png)
 
+This is a screenshot of the AppDaemon logs. Notice there are no errors and the app initialization completes.
+If anyone knows how to get rid of the warning about app descriptions, please let me know.
+![image](https://user-images.githubusercontent.com/4598068/210167164-90f48050-3c4e-46a7-8e17-627a1ddc5715.png)
+
 
 ## 5) Setup a GUI and Test
 Todo
