@@ -79,6 +79,14 @@ Todo
 ### b) Via AppDaemon
 Todo
 
+This already happens in the example script. 
+The following line of code, creates a sensor with `ID = sensor.battery_first_time_slot_1_start` and sets the state to a response from the server.
+
+```
+self.set_state("sensor.battery_first_time_slot_1_start", state = response['obj']['mixBean']['forcedChargeTimeStart1'], attributes = {"friendly_name": "Charge Time 1 Start"})
+```
+
+
 ## 2) Create HA Helpers
 Todo
 
