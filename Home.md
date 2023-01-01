@@ -85,9 +85,10 @@ Todo
 ![image](https://user-images.githubusercontent.com/4598068/210166910-c4bf0c41-c2a5-407f-8452-198af453d485.png)
 ![image](https://user-images.githubusercontent.com/4598068/210166959-9fdfe943-e182-42e1-8132-b29979763243.png)
 
-
 ## 3) Create Secrets.yaml Entries
 Todo
+
+![image](https://user-images.githubusercontent.com/4598068/210166981-e85add71-fabd-4460-8ca2-4358b27ee7da.png)
 
 ## 4) Create AppDaemon files
 Todo
