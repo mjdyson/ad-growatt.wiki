@@ -125,7 +125,6 @@ entities:
   - entity: input_button.reset_time
     name: Clear Local Sensor Values
 title: Get Values from Server
-state_color: false
 ```
 
 ### Card 2
