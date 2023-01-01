@@ -82,6 +82,10 @@ Todo
 ## 2) Create HA Helpers
 Todo
 
+![image](https://user-images.githubusercontent.com/4598068/210166910-c4bf0c41-c2a5-407f-8452-198af453d485.png)
+![image](https://user-images.githubusercontent.com/4598068/210166959-9fdfe943-e182-42e1-8132-b29979763243.png)
+
+
 ## 3) Create Secrets.yaml Entries
 Todo
 
