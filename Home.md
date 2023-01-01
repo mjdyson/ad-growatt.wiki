@@ -28,7 +28,7 @@ to allow settings to be read from the mix inverters
 
 The AppDaemon app works by emulating the functionality provided by an iOS / Android app in conjunction with the Shine Server capability. The Shine Server will do the communication with your plant and ensure that all the modes are switched when requested. **If the server is down, your functions will fail.**
 
-[Insert Architecture Image Here]
+![image](https://user-images.githubusercontent.com/4598068/210166704-881b9127-29b1-4844-997d-1785bb4ed272.png)
 
 The AppDaemon app has 2 basic functions:
 1) Get Current Values on the server (for displaying in HA)
