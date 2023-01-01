@@ -135,8 +135,8 @@ entities:
     name: Update the Server
   - entity: script.growatt_reset_time_off_peak
     name: Reset Time to Test Values
-title: Update Server with Values```
-
+title: Update Server with Values
+```
 
 ## 6) Check your Growatt account
 Todo
