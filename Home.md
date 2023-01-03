@@ -90,6 +90,7 @@ self.set_state("sensor.battery_first_time_slot_1_start", state = response['obj']
 ## 2) Create HA Helpers and Scripts
 Todo
 
+![image](https://user-images.githubusercontent.com/4598068/210440029-24b2c3ff-4913-48f1-b1f2-72113dd214aa.png)
 ![image](https://user-images.githubusercontent.com/4598068/210166910-c4bf0c41-c2a5-407f-8452-198af453d485.png)
 ![image](https://user-images.githubusercontent.com/4598068/210166959-9fdfe943-e182-42e1-8132-b29979763243.png)
 
