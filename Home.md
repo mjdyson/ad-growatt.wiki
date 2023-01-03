@@ -87,11 +87,33 @@ self.set_state("sensor.battery_first_time_slot_1_start", state = response['obj']
 ```
 
 
-## 2) Create HA Helpers
+## 2) Create HA Helpers and Scripts
 Todo
 
 ![image](https://user-images.githubusercontent.com/4598068/210166910-c4bf0c41-c2a5-407f-8452-198af453d485.png)
 ![image](https://user-images.githubusercontent.com/4598068/210166959-9fdfe943-e182-42e1-8132-b29979763243.png)
+
+A script named growatt_reset_time_to_offpeak (yaml is below).
+This script was only used to allow me to quickly get back to my off-peak window. 
+
+![image](https://user-images.githubusercontent.com/4598068/210439551-f2d315e8-70d5-44aa-a156-4e77a54ae8e9.png)
+
+```
+alias: growatt_reset_time_to_offpeak
+sequence:
+  - service: input_datetime.set_datetime
+    data:
+      time: "00:30:00"
+    target:
+      entity_id: input_datetime.growatt_start_time
+  - service: input_datetime.set_datetime
+    data:
+      time: "04:30:00"
+    target:
+      entity_id: input_datetime.growatt_end_time
+mode: single
+icon: mdi:recycle-variant
+```
 
 ## 3) Create secrets.yaml Entries
 Todo
