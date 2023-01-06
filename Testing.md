@@ -21,15 +21,17 @@ homeassistant:
   packages: !include_dir_merge_named packages
 ```
 
-2) Create the folder structure and place config.yaml in from the github
+2) Update growatt_app.py file. It's changed to reference the new sensors / helpers
+
+3) Create the folder structure and place config.yaml in from the github
 
 ![image](https://user-images.githubusercontent.com/4598068/211098516-e2d633af-7bb9-41c1-a0c0-af9218cc0eb2.png)
 
-3) Restart your HomeAssistant to reload with the new config
+4) Restart your HomeAssistant to reload with the new config
 
 Settings >> System >> Restart (top right of the screen)
 
-4) Adjust the Dashboard to use the new sensors.
+5) Adjust the Dashboard to use the new sensors.
 
 ### Card 1
 ![image](https://user-images.githubusercontent.com/4598068/211099152-f4270838-e3cb-4e58-b04e-91514fe80358.png)
