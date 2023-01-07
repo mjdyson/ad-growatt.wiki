@@ -1,7 +1,4 @@
-
-
-
-
+# The Testing Branch
 I've created a testing branch on the server and aim to share maturing features, until we're done.
 
 # Test 1
@@ -14,6 +11,12 @@ The only problem with migrating to this approach is that your old sensors will s
 Setting this up is simple
 
 ## Setup
+
+0) Remove any of the entities you created to make the script work. If you don't remove these, you will get an error on your next reboot.
+This includes:
+* Helpers
+* Scripts
+
 1) Add the Packages configuration into `configuration.yaml`
 
 ```
