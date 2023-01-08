@@ -1,4 +1,4 @@
-# I've made a first pass at an example that allows control of different devices.
+I've made a first pass at an example that allows control of different devices.
 
 Before attempting to configure this setup, make sure the previous test is running. It refers to new sensors / helpers that are configured a slightly different way. See link -> https://github.com/mjdyson/ad-growatt/tree/test
 
