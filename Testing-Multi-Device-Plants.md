@@ -4,6 +4,13 @@ Before attempting to configure this setup, make sure the previous test is runnin
 
 Next, the multi-device branch is located here -> https://github.com/mjdyson/ad-growatt/tree/test-multi-device
 
+# Basic Operation
+
+* One device is controlled at a time.
+* Click the "Get device IDs" button to get a dropdown list of all of the devices on your plant
+* If you do not select a device (or click the button as per above), the app should just get the first device on your plant. 
+* If you do select a plant, the get and set cards should work with the selected device.
+
 # Setup 
 
 1) Backup your setup - this test may not work out as expected - this includes "growatt_app.py" and "config.yaml" (from earlier tests(
@@ -27,5 +34,3 @@ title: Get Device IDs
 5) Test Test Test. 
 
 A refresh of the page may be required before it will allow you to select your devices. 
-If you do not select a device, the app should just get the first device on your plant. 
-If you do select a plant, the get and set cards should work with the selected device.
