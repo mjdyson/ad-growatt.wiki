@@ -19,7 +19,7 @@ Next, the multi-device branch is located here -> https://github.com/mjdyson/ad-g
 
 3) Reboot Home Assistant (Settings >> System >> Reboot)
 
-4) Configure new input selector card
+4) Configure new input selector card in addition to what you already have
 
 ```
 type: entities
