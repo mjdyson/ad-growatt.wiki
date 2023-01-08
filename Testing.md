@@ -1,7 +1,6 @@
 # The Testing Branch
 I've created a testing branch on the server and aim to share maturing features, until we're done.
 
-# Test 1
 See https://github.com/mjdyson/ad-growatt/issues/2
 
 @jakobmoll suggested that we could make the configuration of the appdaemon app a little simpler, by providing all of the required scripts, sensors, helpers etc in a single configuration "package" placed in the Packages folder.
